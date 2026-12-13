@@ -1,3 +1,4 @@
+import java.time.Duration;
 import java.time.LocalDateTime;
 
 public class Vakt {
@@ -13,5 +14,18 @@ public class Vakt {
         this.sluttTid = sluttTid;
     }
 
+    public double timer() {
+
+
+        long minutter = Duration.between(startTid, sluttTid).toMinutes();
+
+        double timer = minutter / 60.0;
+
+        return timer;
+
+    }
+
 
 }
+
+
