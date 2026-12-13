@@ -25,6 +25,13 @@ public class Vakt {
 
     }
 
+    public double lonn(double timelonn){
+
+        double lonn = timelonn* timer();
+
+        return lonn;
+    }
+
 
 }
 
